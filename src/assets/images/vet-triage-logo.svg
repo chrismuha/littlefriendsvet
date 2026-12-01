@@ -2,8 +2,8 @@
   <title id="title">VetTriage</title>
   <desc id="desc">VetTriage logo with a paw inside a computer screen</desc>
   <g fill="none" fill-rule="evenodd">
-    <text x="12" y="140" fill="#d91b5c" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-size="132" font-weight="700" letter-spacing="-8">Vet</text>
-    <text x="276" y="140" fill="#3c557a" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-size="132" font-weight="700" letter-spacing="-8">Triage</text>
+    <text x="12" y="140" fill="#d91b5c" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-size="99pt" font-weight="700" letter-spacing="-8">Vet</text>
+    <text x="276" y="140" fill="#3c557a" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-size="99pt" font-weight="700" letter-spacing="-8">Triage</text>
     <circle cx="454" cy="28" r="16" fill="#7dc9cb"/>
     <rect x="103" y="198" width="592" height="289" rx="47" stroke="#7dc9cb" stroke-width="32"/>
     <g fill="#3c557a" transform="translate(276 259)">
